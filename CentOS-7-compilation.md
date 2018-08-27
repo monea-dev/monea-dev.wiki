@@ -1,0 +1,18 @@
+## Preparation
+
+If you want to compile with libdb4 you need to install EPEL repository.
+```bash
+sudo yum install epel-release
+```
+
+```bash
+sudo yum install libdb4 libdb4-cxx libdb4-cxx-devel libevent-devel libtool-ltdl-devel
+```
+## Compilation
+In order to build current version use
+
+```bash
+./autogen.sh
+./configure --disable-tests
+make
+```
