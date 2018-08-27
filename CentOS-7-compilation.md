@@ -1,5 +1,10 @@
 ## Preparation
 
+In case of minimal distribution installation
+```bash
+sudo yum group install 'Development tools'
+```
+
 If you want to compile with libdb4 you need to install EPEL repository.
 ```bash
 sudo yum install epel-release
